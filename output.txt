@@ -1,0 +1,81 @@
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :resolveMainClassName UP-TO-DATE
+
+> Task :bootRun FAILED
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.0)
+
+2026-12-13T17:41:58.209-07:00  INFO 13208 --- [ordermgmt] [           main] c.example.orderapi.OrdermgmtApplication  : Starting OrdermgmtApplication using Java 21.0.13.1 with PID 13208 (D:\springboot\ordermgmt\build\classes\java\main started by Shrav in D:\springboot\ordermgmt)
+2026-12-13T17:41:58.211-07:00  INFO 13208 --- [ordermgmt] [           main] c.example.orderapi.OrdermgmtApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T17:41:58.253-07:00  INFO 13208 --- [ordermgmt] [           main] .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file D:\springboot\ordermgmt\compose.yaml
+2026-12-13T17:41:58.396-07:00 ERROR 13208 --- [ordermgmt] [           main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.boot.docker.compose.core.DockerProcessStartException: Unable to start docker process. Is docker correctly installed?
+	at org.springframework.boot.docker.compose.core.DockerCli$DockerCommands.getDockerCommand(DockerCli.java:140) ~[spring-boot-docker-compose-4.2.0.jar:4.2.0]
+	at org.springframework.boot.docker.compose.core.DockerCli$DockerCommands.<init>(DockerCli.java:129) ~[spring-boot-docker-compose-4.2.0.jar:4.2.0]
+	at org.springframework.boot.docker.compose.core.DockerCli.lambda$new$0(DockerCli.java:55) ~[spring-boot-docker-compose-4.2.0.jar:4.2.0]
+	at java.base/java.util.HashMap.computeIfAbsent(HashMap.java:1228) ~[na:na]
+	at org.springframework.boot.docker.compose.core.DockerCli.<init>(DockerCli.java:54) ~[spring-boot-docker-compose-4.2.0.jar:4.2.0]
+	at org.springframework.boot.docker.compose.core.DockerCompose.get(DockerCompose.java:142) ~[spring-boot-docker-compose-4.2.0.jar:4.2.0]
+	at org.springframework.boot.docker.compose.lifecycle.DockerComposeLifecycleManager.getDockerCompose(DockerComposeLifecycleManager.java:183) ~[spring-boot-docker-compose-4.2.0.jar:4.2.0]
+	at org.springframework.boot.docker.compose.lifecycle.DockerComposeLifecycleManager.start(DockerComposeLifecycleManager.java:103) ~[spring-boot-docker-compose-4.2.0.jar:4.2.0]
+	at org.springframework.boot.docker.compose.lifecycle.DockerComposeListener.onApplicationEvent(DockerComposeListener.java:41) ~[spring-boot-docker-compose-4.2.0.jar:4.2.0]
+	at org.springframework.boot.docker.compose.lifecycle.DockerComposeListener.onApplicationEvent(DockerComposeListener.java:23) ~[spring-boot-docker-compose-4.2.0.jar:4.2.0]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.doInvokeListener(SimpleApplicationEventMulticaster.java:180) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.invokeListener(SimpleApplicationEventMulticaster.java:173) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.multicastEvent(SimpleApplicationEventMulticaster.java:151) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.multicastEvent(SimpleApplicationEventMulticaster.java:133) ~[spring-context-7.1.0.jar:7.1.0]
+	at org.springframework.boot.context.event.EventPublishingRunListener.multicastInitialEvent(EventPublishingRunListener.java:125) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.context.event.EventPublishingRunListener.contextLoaded(EventPublishingRunListener.java:87) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplicationRunListeners.lambda$contextLoaded$0(SpringApplicationRunListeners.java:62) ~[spring-boot-4.2.0.jar:4.2.0]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[na:na]
+	at org.springframework.boot.SpringApplicationRunListeners.doWithListeners(SpringApplicationRunListeners.java:115) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplicationRunListeners.doWithListeners(SpringApplicationRunListeners.java:109) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplicationRunListeners.contextLoaded(SpringApplicationRunListeners.java:62) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.prepareContext(SpringApplication.java:404) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:308) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343) ~[spring-boot-4.2.0.jar:4.2.0]
+	at com.example.orderapi.OrdermgmtApplication.main(OrdermgmtApplication.java:10) ~[main/:na]
+Caused by: org.springframework.boot.docker.compose.core.ProcessStartException: Unable to start command docker version --format {{.Client.Version}}
+	at org.springframework.boot.docker.compose.core.ProcessRunner.startProcess(ProcessRunner.java:120) ~[spring-boot-docker-compose-4.2.0.jar:4.2.0]
+	at org.springframework.boot.docker.compose.core.ProcessRunner.run(ProcessRunner.java:81) ~[spring-boot-docker-compose-4.2.0.jar:4.2.0]
+	at org.springframework.boot.docker.compose.core.ProcessRunner.run(ProcessRunner.java:68) ~[spring-boot-docker-compose-4.2.0.jar:4.2.0]
+	at org.springframework.boot.docker.compose.core.DockerCli$DockerCommands.getDockerCommand(DockerCli.java:135) ~[spring-boot-docker-compose-4.2.0.jar:4.2.0]
+	... 25 common frames omitted
+Caused by: java.io.IOException: Cannot run program "docker": CreateProcess error=2, The system cannot find the file specified
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1170) ~[na:na]
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1089) ~[na:na]
+	at org.springframework.boot.docker.compose.core.ProcessRunner.startProcess(ProcessRunner.java:99) ~[spring-boot-docker-compose-4.2.0.jar:4.2.0]
+	... 28 common frames omitted
+Caused by: java.io.IOException: CreateProcess error=2, The system cannot find the file specified
+	at java.base/java.lang.ProcessImpl.create(Native Method) ~[na:na]
+	at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:506) ~[na:na]
+	at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:159) ~[na:na]
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1126) ~[na:na]
+	... 30 common frames omitted
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':bootRun' (registered by plugin 'org.springframework.boot').
+> Process 'command 'C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\bin\java.exe'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 2s
+4 actionable tasks: 1 executed, 3 up-to-date
