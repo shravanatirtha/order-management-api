@@ -1,4 +1,28 @@
 # Order Management API
+
+## Working on the Project (using Gradle)
+
+Compile the application
+gradlew.bat compileJava
+
+Run the application
+gradlew.bat bootRun
+
+Clean the application
+./gradlew clean
+
+Debugging
+gradlew.bat bootRun > output.txt 2>&1
+
+gradlew.bat bootRun --stacktrace
+
+Test the application
+./gradlew test
+
+Build the jar
+./gradlew build
+
+
 ## Architecture
 The system is one stateless API in front of one PostgreSQL primary, with a cache, a replica and a queue added around it for specific jobs.
 Project is a modular monolith, one deployable app with clear internal packages (product, order).  Teams split into microservices only when separate teams or very different scaling needs justify the cost.
