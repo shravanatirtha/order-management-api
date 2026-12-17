@@ -1,5 +1,5 @@
 package com.example.orderapi.order;
 
 public enum OrderStatus {
-PLACED, CANCELLED
+	PLACED, CANCELLED, SHIPPED
 }

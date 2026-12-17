@@ -58,4 +58,14 @@ public class OrderItem {
 		this.unitPrice = unitPrice;
 	}
 
+	protected OrderItem() {
+
+	}
+
+	public OrderItem(CustomerOrder product, int quantity, BigDecimal unitPrice) {
+		this.product = product;
+		this.quantity = quantity;
+		this.unitPrice = unitPrice;
+	}
+
 }
